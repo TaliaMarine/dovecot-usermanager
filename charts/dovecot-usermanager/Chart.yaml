@@ -4,8 +4,8 @@ description: >-
   Web UI to manage the users (passwd-file Secret) of a Dovecot deployment, OIDC
   login only.
 type: application
-version: 1.0.0
-appVersion: 1.0.0
+version: 1.0.1
+appVersion: 1.0.1
 home: https://github.com/TaliaMarine/dovecot-usermanager
 sources:
   - https://github.com/TaliaMarine/dovecot-usermanager
