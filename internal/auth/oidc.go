@@ -128,7 +128,7 @@ func (a *Authenticator) CallbackHandler(w http.ResponseWriter, r *http.Request) 
 		return
 	}
 	vc, err := r.Cookie(verifierCookie)
-	if err != nil {
+	if err != nil || vc.Value == "" {
 		a.fail(w, r, "invalid_flow", err)
 		return
 	}
